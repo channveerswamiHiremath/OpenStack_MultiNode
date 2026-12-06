@@ -20,7 +20,7 @@ The platform was initially deployed across three bare-metal nodes and later expa
 
 ### Compute2 Hardware
 
-A Dell Precision 7960 Tower workstation provided by Samsung Innovation Lab was integrated as the additional compute node.
+A Dell workstation, was integrated as the additional compute node.
 
 - **Processor:** Intel Xeon w9-3475X (36 Cores / 72 Threads)
 - **Memory:** 256 GB RAM
